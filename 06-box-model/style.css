@@ -51,7 +51,7 @@ a:hover {
     color: red;
 }
 
-nav a:focus {
+nav a:focus-visible {
     outline: 3px solid orange;
     outline-offset: 3px;
 }

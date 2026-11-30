@@ -45,3 +45,27 @@ Horizontal margins do not collapse.
 ## DevTools Results
 
 all my predictions were correct
+
+
+
+## Review Feedback
+
+### Inline Width
+
+I added `width: 200px` to the inline element. The width did not change because normal inline elements do not respect the CSS width property. Using `inline-block` would allow the width to be applied.
+
+### Parent-Child Margin Collapsing
+
+After removing the border from `.collapse-demo`, the first paragraph's top margin can collapse with its parent's margin. The spacing moves outside the parent instead of remaining inside it.
+
+### Checking 216px in DevTools
+
+I opened Chrome DevTools, selected the middle box in the content-box example, and checked its dimensions in the Computed panel.
+
+The calculation was:
+
+180px + 30px padding + 6px border = 216px.
+
+### What I Am Still Unsure About
+
+I would like to understand the exact conditions under which margins between a parent and its first child collapse, and when borders or padding prevent this behavior.

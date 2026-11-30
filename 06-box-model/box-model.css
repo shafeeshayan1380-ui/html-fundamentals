@@ -79,6 +79,7 @@ body {
 .inline-example {
     display: inline;
     background-color: lightgreen;
+    width: 200px
 }
 
 .inline-block-example {
@@ -102,12 +103,13 @@ body {
     overflow: auto;
 }
 
-/* Margin collapsing: 50px and 30px collapse to 50px, not 80px. */
 .collapse-demo {
+    background-color: lightyellow;
     border: 1px solid gray;
 }
 
 .collapse-one {
+    margin-top: 40px;
     margin-bottom: 50px;
     background-color: lightblue;
 }
@@ -116,3 +118,13 @@ body {
     margin-top: 30px;
     background-color: lightgreen;
 }
+
+
+
+
+
+
+
+
+
+
