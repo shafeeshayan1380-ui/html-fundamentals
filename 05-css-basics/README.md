@@ -32,3 +32,21 @@ I also learned that `!important` can override normal declarations, but it is bet
 ## My Mistakes
 
 I did not make any incorrect predictions. All five results matched my expectations after checking them in DevTools.
+
+## Review Feedback
+
+### Inline vs Inline-block
+
+I used `inline-block` because the navigation items should stay next to each other while keeping their padding and borders properly spaced.
+
+With `inline`, vertical padding and borders are visible but do not increase the line box height. This can cause overlapping.
+
+### Focus vs Focus-visible
+
+`:focus` applies when an element receives focus.
+
+`:focus-visible` applies when the browser decides that a visible focus indicator is needed, usually when navigating with the keyboard.
+
+### Specificity Question
+
+`nav a:focus` wins because it has higher specificity.(class and element selector)
