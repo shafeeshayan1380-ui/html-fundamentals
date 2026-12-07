@@ -1,0 +1,113 @@
+
+:root {
+    /* Colors */
+    --color-text: #273642;
+    --color-background: hsl(187 35% 91%);
+    --color-surface: white;
+    --color-accent: #0f766e;
+    --color-muted: rgb(70 91 103 / 0.85);
+
+    /* Font sizes */
+    --font-base: 1rem;
+    --font-title: 2.25rem;
+    --font-heading: 1.5rem;
+    --font-subheading: 1.25rem;
+    --font-small: 0.875rem;
+}
+
+/* Page */
+
+body {
+    max-width: 52rem;
+    margin: 0 auto;
+    padding: 1rem;
+    font-family: "Inter", Arial, sans-serif;
+    font-size: var(--font-base);
+    font-weight: 400;
+    line-height: 1.6;
+    color: var(--color-text);
+    background-color: var(--color-background);
+}
+
+header, main, footer {
+    background: var(--color-surface);
+    padding: 1.5rem;
+    margin: 1rem;
+    border: 1px solid var(--color-muted);
+}
+
+header, footer {
+    text-align: center;
+}
+
+/* Text */
+
+h1, h2, h3 {
+    color: var(--color-accent);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: var(--font-title);
+}
+
+h2 {
+    font-size: var(--font-heading);
+}
+
+h3 {
+    font-size: var(--font-subheading);
+}
+
+.intro {
+    font-size: var(--font-subheading);
+    color: var(--color-muted);
+}
+
+/* Links */
+
+a {
+    color: var(--color-accent);
+    text-decoration: underline;
+    transition: color 0.2s, background-color 0.2s;
+}
+
+a:hover {
+    color: var(--color-surface);
+    background-color: var(--color-accent);
+}
+
+nav a {
+    margin:0.5rem 0.2rem 0 0 ;
+    text-decoration: none; /* Remove underline for nav links */
+    border: 1px solid var(--color-accent);
+    border-radius: 0.25rem;
+    padding: 0.3rem;
+}
+
+/* Sections and photo */
+
+section {
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--color-muted);
+}
+
+.profile-image {
+    height: 10rem;
+    width: 10rem;
+    border: 1px solid var(--color-accent);
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+footer p {
+    color: var(--color-muted);
+    font-size: var(--font-small);
+}
+
+::selection {
+    color: var(--color-surface);
+    background-color: var(--color-accent);
+}
